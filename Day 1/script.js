@@ -1,0 +1,22 @@
+//This Print
+console.log("Hello World");
+console.log("Faiza");
+
+//Variable 
+const student ="Faiza";
+let age = 19;
+let city = "Damanhour"
+let isStudent = true;
+
+console.log("my name is" + student + ",I am " + age + " years old, from " + city + " , student: " + isStudent);
+
+//تجربه const
+const country = "Egypt";
+//جربت اغير country وظهر خطا TypeError
+//لان const مينفعش تتغير بعد التعريف للقيم 
+//country = "Damanhour";
+
+//الفرق بين let و const
+//let متغير قابل لتغيير قيمته لاحقا ويقتصر وجوده داخل الكتله البرمجيه و اعاده التعين مسموحه ايضا و  ويمكن تعريفها دون قيمه اوليه فتكون قيميتها undefind
+//constقيمه ثابته لايمكن تغيرها او اعاده تعينيها بعد ربطها اول مره وتخضع لنفس قواعد النطاق الكتلي لlet وغير مسموح اعاده تعينيها مره اخري تسبب خطا 
+//متي نختار كل منهما ؟ يفضل استخدام const افتراضيا لمعظم القيم,واستخدام let عندما نعلم ان القيمه ستتغير اثناء التنفيذ.
