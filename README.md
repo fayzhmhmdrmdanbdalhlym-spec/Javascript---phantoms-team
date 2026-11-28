@@ -1,2 +1,2 @@
-# Javascript---phantoms-team
+# Javascript-phantoms-team
 Learning Javascript
