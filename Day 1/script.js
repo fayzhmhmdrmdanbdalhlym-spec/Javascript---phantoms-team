@@ -7,7 +7,9 @@ const student ="Faiza";
 let age = 19;
 let city = "Damanhour"
 let isStudent = true;
-
+let job = "student";
+let height = 1.65;
+let hobby = "programming";
 console.log("my name is" + student + ",I am " + age + " years old, from " + city + " , student: " + isStudent);
 
 //تجربه const
