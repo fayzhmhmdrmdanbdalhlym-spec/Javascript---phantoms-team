@@ -1,7 +1,9 @@
 AI and Hardware Integration in OMNI-SWARM
 
 Student Name: Faiza Mohamed Ramadan Abdelhalim
+
 Student ID: 2520690
+
 Project: OMNI-SWARM
 
 1. Why Do We Need AI?
